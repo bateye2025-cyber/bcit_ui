@@ -1,0 +1,56 @@
+# =========================
+# Node.js (Frontend + Backend)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Environment Files (NEVER commit secrets!)
+# =========================
+.env
+.env.local
+.env.*.local
+.env.example   # optional, keep if you want a template
+
+# =========================
+# Build / Output
+# =========================
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+tmp/
+temp/
+uploads/
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+*.log.*
+*.out
+*.pid
+*.seed
+*.gz
+
+# =========================
+# OS / Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Test Files
+# =========================
+jest-test-results.json
